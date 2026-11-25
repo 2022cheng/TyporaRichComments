@@ -1,0 +1,6 @@
+# UI 设计稿作为文档，不参与语言占比
+v1.0.0/UI设计/** linguist-documentation=true
+
+# 插件源码参与语言统计
+*.js linguist-generated=false linguist-detectable=true
+*.css linguist-generated=false linguist-detectable=true
