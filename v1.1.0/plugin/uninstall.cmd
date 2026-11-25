@@ -1,4 +1,6 @@
 @echo off
+rem Keep this launcher ASCII-only for Windows code-page compatibility.
+rem Delegate file changes to the adjacent PowerShell script.
 title Typora Rich Comments Uninstaller
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0uninstall.ps1"
 set "TRC_EXIT=%ERRORLEVEL%"

@@ -1,6 +1,6 @@
 # Typora 独立评论插件 v1.1.0
 
-交互式 HTML 导出版本，原目录名为 `TyporaRichComments - 副本`。
+在基础评论功能上增加交互式 HTML 导出。
 
 ## 更新日志
 
