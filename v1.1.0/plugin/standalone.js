@@ -496,6 +496,19 @@
   function addContextItem() {
     const menu = document.querySelector("#context-menu");
     if (!menu) return;
+
+    // 与原生菜单共用文字起始位置，同时保留独立元素以隔离子菜单事件。
+    const nativeItem = menu.querySelector(":scope > li.has-extra-menu > a");
+    if (nativeItem) {
+      const linkStyle = getComputedStyle(nativeItem);
+      const itemStyle = getComputedStyle(nativeItem.parentElement);
+      const textInset =
+        (parseFloat(linkStyle.paddingLeft) || 0) +
+        (parseFloat(itemStyle.paddingLeft) || 0);
+
+      menu.style.setProperty("--trc-menu-text-inset", `${textInset}px`);
+    }
+
     let item = menu.querySelector("[data-trc-add]");
     if (!item) {
       item = document.createElement("div");

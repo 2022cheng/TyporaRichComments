@@ -702,7 +702,9 @@ body.show-license-panel #typora-rich-comments {
 #context-menu [data-trc-add] > a,
 #context-menu [data-trc-export] > a {
   display: block;
-  padding: 6px 30px;
+  /* 左侧间距由原生“段落 / 插入”菜单项计算，避免主题或缩放变化后错位。 */
+  padding: 6px 24px;
+  padding-left: var(--trc-menu-text-inset, 24px);
   white-space: nowrap;
   color: inherit;
   text-decoration: none;
